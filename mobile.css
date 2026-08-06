@@ -1,0 +1,182 @@
+
+@media (max-width:768px){
+
+    #menu-icon{
+        display:block;
+        font-size:3rem;
+        color:#fff;
+        cursor:pointer;
+        z-index:1001;
+    }
+
+    .header{
+        padding:15px 5%;
+    }
+
+    .logo img{
+        width:120px;
+    }
+
+    .navbar{
+
+        position:fixed;
+
+        top:0;
+
+        right:-100%;
+
+        width:260px;
+
+        height:100vh;
+
+        background:#111;
+
+        display:flex;
+
+        flex-direction:column;
+
+        justify-content:center;
+
+        align-items:center;
+
+        gap:2rem;
+
+        transition:.4s ease;
+
+        z-index:1000;
+
+    }
+
+    .navbar.active{
+        right:0;
+    }
+
+    .navbar a{
+        font-size:2rem;
+    }
+
+    /* HOME */
+
+    .home{
+        flex-direction:column-reverse;
+        text-align:center;
+        gap:3rem;
+    }
+
+    .home-content h1{
+        font-size:3.5rem;
+    }
+
+    .home-content h3{
+        font-size:2rem;
+    }
+
+    .home-content p{
+        font-size:1.5rem;
+    }
+
+    .home-img img{
+        width:90%;
+        max-width:350px;
+    }
+
+    /* ABOUT */
+
+         .about{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+        gap:4rem;
+
+    }
+
+    .about-image,
+    .about-img{
+
+        display:flex;
+
+        justify-content:center;
+
+    }
+
+    .about-image img,
+    .about-img img{
+
+        width:90%;
+
+        max-width:350px;
+
+    }
+
+    .about-boxes{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+    /* SERVICES */
+
+    .services-container{
+        grid-template-columns:1fr;
+    }
+
+    /* PROCESS */
+
+    .process-container{
+        grid-template-columns:1fr;
+    }
+
+    /* PORTFOLIO */
+
+    .portfolio-container{
+        grid-template-columns:1fr;
+    }
+
+    .portfolio-box img{
+        height:300px;
+    }
+
+    @media (max-width:768px){
+
+    .testimonial-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .testimonial-card{
+
+        padding:25px;
+
+    }
+
+    .client{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+
+    /* CONTACT */
+
+    .contact-container{
+        grid-template-columns:1fr;
+    }
+
+    .contact form{
+        width:100%;
+    }
+
+    /* FOOTER */
+
+    .footer-container{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+
